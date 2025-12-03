@@ -1,0 +1,18 @@
+body{
+    background-color:magenta;
+}
+
+h1{
+    color:purple;
+}
+
+p{
+    color:purple;
+}
+   
+img{
+    width: 150px;
+    padding: 5px;
+    border-radius: 4px;
+}
+
